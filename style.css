@@ -355,9 +355,11 @@ h3 { font-size: 1.3rem; letter-spacing: -.025em; }
 .certificate-meta { display: grid; justify-items: end; }
 .certificate-date { display: grid; text-align: right; color: #c2d5f5; font: .81rem/1.55 var(--mono); }
 .certificate-date span { color: var(--muted); }
-.resume-panel { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 18px; padding: clamp(18px, 4vw, 32px); background: linear-gradient(105deg, #101d34, #0c1426); }
-.resume-panel h2 { margin: 0 0 5px; font-size: clamp(1.7rem, 3.6vw, 2.6rem); }
-.file-type { font-size: .75rem; }
+.resume-heading { display: flex; align-items: center; gap: 14px; }
+.resume-heading h2 { margin: 0; font-size: clamp(1.7rem, 3.6vw, 2.6rem); }
+.resume-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.resume-panel { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: clamp(18px, 4vw, 32px); background: linear-gradient(105deg, #101d34, #0c1426); }
+.resume-panel .actions { margin-top: auto; padding-top: 10px; }
 .contact {
   text-align: center;
   background: radial-gradient(ellipse at 50% 105%, #1839738a, transparent 65%), #0b1222;
@@ -411,8 +413,7 @@ h3 { font-size: 1.3rem; letter-spacing: -.025em; }
   .section { padding-block: 55px; }
   .about-layout { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .resume-panel { grid-template-columns: auto 1fr; }
-  .resume-panel .button { grid-column: 2; justify-self: start; }
+  .resume-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 500px) {
@@ -423,7 +424,6 @@ h3 { font-size: 1.3rem; letter-spacing: -.025em; }
   .certificate-meta { grid-column: 2; justify-items: start; }
   .certificate-date { display: flex; gap: 10px; text-align: left; }
   .feature-icon { width: 40px; height: 40px; }
-  .resume-panel { gap: 10px 13px; }
   .orbit { margin-block: 8px 0; }
   .orbit-label { padding: 7px 8px; }
 }
